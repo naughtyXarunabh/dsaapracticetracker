@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "category": "Arrays",
+    "description": "Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target.",
+    "examples": [
+      {
+        "input": "nums = [2,7,11,15], target = 9",
+        "output": "[0,1]",
+        "explanation": "Because nums[0] + nums[1] == 9, we return [0, 1]."
+      }
+    ],
+    "constraints": ["2 ≤ nums.length ≤ 10⁴", "-10⁹ ≤ nums[i] ≤ 10⁹"],
+    "companies": ["Google", "Amazon", "Microsoft"],
+    "tags": ["Array", "Hash Table"]
+  },
+  {
+    "title": "Add Two Numbers",
+    "difficulty": "Medium",
+    "category": "Linked Lists",
+    "description": "You are given two non-empty linked lists representing two non-negative integers. The digits are stored in reverse order, and each of their nodes contains a single digit. Add the two numbers and return the sum as a linked list.",
+    "examples": [
+      {
+        "input": "l1 = [2,4,3], l2 = [5,6,4]",
+        "output": "[7,0,8]",
+        "explanation": "342 + 465 = 807."
+      }
+    ],
+    "constraints": ["The number of nodes in each linked list is in the range [1, 100]"],
+    "companies": ["Facebook", "Apple", "Microsoft"],
+    "tags": ["Linked List", "Math", "Recursion"]
+  },
+  {
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Medium",
+    "category": "Strings",
+    "description": "Given a string s, find the length of the longest substring without repeating characters.",
+    "examples": [
+      {
+        "input": "s = \"abcabcbb\"",
+        "output": "3",
+        "explanation": "The answer is \"abc\", with the length of 3."
+      }
+    ],
+    "constraints": ["0 ≤ s.length ≤ 5 * 10⁴"],
+    "companies": ["Amazon", "Microsoft", "Adobe"],
+    "tags": ["Hash Table", "String", "Sliding Window"]
+  },
+  {
+    "title": "Median of Two Sorted Arrays",
+    "difficulty": "Hard",
+    "category": "Arrays",
+    "description": "Given two sorted arrays nums1 and nums2 of size m and n respectively, return the median of the two sorted arrays.",
+    "examples": [
+      {
+        "input": "nums1 = [1,3], nums2 = [2]",
+        "output": "2.00000",
+        "explanation": "merged array = [1,2,3] and median is 2."
+      }
+    ],
+    "constraints": ["nums1.length == m", "nums2.length == n"],
+    "companies": ["Google", "Facebook", "Apple"],
+    "tags": ["Array", "Binary Search", "Divide and Conquer"]
+  },
+  {
+    "title": "Longest Palindromic Substring",
+    "difficulty": "Medium",
+    "category": "Strings",
+    "description": "Given a string s, return the longest palindromic substring in s.",
+    "examples": [
+      {
+        "input": "s = \"babad\"",
+        "output": "\"bab\"",
+        "explanation": "\"aba\" is also a valid answer."
+      }
+    ],
+    "constraints": ["1 ≤ s.length ≤ 1000"],
+    "companies": ["Amazon", "Microsoft", "Facebook"],
+    "tags": ["String", "Dynamic Programming"]
+  }
+]
